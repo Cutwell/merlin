@@ -1,6 +1,6 @@
 ![Merlin! It's dangerous to go alone!](/merlin/public/merlin-thumbnail.jpg)
 
-# Merlin - Minecraft Recipe Assistant
+# Merlin
 
 Merlin helps players discover crafting recipes, smelting processes, and game mechanics.
 
