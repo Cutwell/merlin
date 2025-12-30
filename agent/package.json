@@ -1,0 +1,23 @@
+{
+  "name": "merlin-agent",
+  "version": "1.0.0",
+  "description": "Minecraft recipe assistant AI agent with RAG capabilities",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["ai", "minecraft", "recipes", "claude", "rag"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "node-fetch": "^3.3.2",
+    "cheerio": "^1.0.0",
+    "openai": "^4.73.0"
+  }
+}
