@@ -4,6 +4,8 @@
 
 Merlin helps players discover crafting recipes, smelting processes, and game mechanics.
 
+[Try a demo using WebLLM](https://merlin-craft.pages.dev/).
+
 ## Features
 
 - **Multi-LLM Support**: Works with Anthropic Claude, OpenAI GPT, local Ollama models, or OpenRouter
